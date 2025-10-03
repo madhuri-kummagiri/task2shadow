@@ -1,0 +1,198 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="task.task2.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" 	xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:tnt="sap.tnt">
+    <Page id="page1"    class="sapUiContentPadding">   
+<subHeader>
+      <Toolbar>
+      <Button icon="sap-icon://sys-back" press="BackToView1"></Button>
+      <Image src="https://i.pinimg.com/280x280_RS/15/05/43/150543951b1391fddcbd7a47c441976c.jpg" decorative="false" press="onLogoPressed" tooltip="SAP Logo" width="60px" height="30px" />
+        
+       
+        <Title text="Equipment Data Display" level="H2" />
+        <ToolbarSpacer />
+             <HBox >
+                <items>
+                    <core:Icon src="sap-icon://search"></core:Icon>
+                </items>
+            </HBox>
+             <HBox >
+                <items>
+                    <core:Icon src="sap-icon://person-placeholder"></core:Icon>
+                </items>
+            </HBox>
+      </Toolbar>
+</subHeader>
+
+      <Toolbar>
+        <ToolbarSpacer />
+        <Title text="Equipment Data Display" level="H3" />
+        <ToolbarSpacer />
+        <Button icon="sap-icon://display" text="Display"></Button>
+      </Toolbar>
+
+      <VBox class="sapUiSmallMargin">
+		<f:SimpleForm id="SimpleFormChange480_12120Dual"
+			editable="true"
+			layout="ResponsiveGridLayout"
+			labelSpanXL="4"
+			labelSpanL="4"
+			labelSpanM="12"
+			labelSpanS="12"
+			adjustLabelSpan="false"
+			emptySpanXL="0"
+			emptySpanL="0"
+			emptySpanM="0"
+			emptySpanS="0"
+			columnsXL="2"
+			columnsL="2"
+			columnsM="2"
+			singleContainerFullSize="false" >
+			<f:content>
+				
+				<Label text="Equipment" />
+				<Input value="{equipment_no}" />
+				<Label text="Category" />
+				<Input value="{category}" />
+				
+				<Label text="Description"  />
+				<Input value="{description}" />
+					
+				
+				<core:Title />
+				<Label text="System Status" />
+				<Input value="{system_status}"  />
+				<Label text="User Status" />
+				<Input value="{user_status}" />
+			</f:content>
+		</f:SimpleForm>
+	</VBox>
+    <IconTabBar
+		id="idIconTabBarNoIcons"
+		expanded="{device>/isNoPhone}"
+		class="sapUiResponsiveContentPadding">
+        <items>
+            <IconTabFilter  text="General" key="general">
+            <content>
+                <f:SimpleForm editable="true" layout="ResponsiveGridLayout" >
+                
+                    <f:content>
+                    
+                        <Title text="General Data"></Title>
+                        <Label text="Object Type:" />
+                        <Input id="type" value="{object_type}"></Input>
+                        <Label text="Authorize Group:" />
+                        <Input id="group" value="{authoriz_group}"></Input>
+                        <Label text="Weight:" />
+                        <Input id="weight" value="{weight}">
+                        </Input>
+                        <Input placeholder="KG" value="{weight_gm}"></Input>
+                        <Label text="Size/Dimension:" />
+                        <Input  value="{equipment_size}"></Input>
+                        <Label text="Inventory No:" />
+                        <Input  value="{inventory_no}"></Input>
+                        
+                       
+                        <core:Title text="Manufacture Data" />
+                        <Label text="Manufacturer:"></Label>
+                        <Input value="{Manufacturer}"></Input>
+                        <Label text="Manufacturer Country:"></Label>
+                        <Input value="{Manufacturer_Country}"></Input>
+                        <Label text="Model No:"></Label>
+                        <Input value="{Model_No}"></Input>
+                        <Label text="Constry.yr/month:"></Label>
+                        <Input value="{Construction_Year}"></Input>
+                        <Input value="{Construction_Month}"></Input>
+                        <Label text="Manufacture Part No:"></Label>
+                        <Input value="{Manufacture_Part_No}"></Input>
+                        <Label text="Manufacture Sr/No"></Label>
+                        <Input value="{Manufacture_Serial_No}"></Input>
+
+                        <core:Title text="Reference Data" />
+                        <Label text="Acquistion Date:"></Label>
+                        <Input value="{Acquisition_Date}"></Input>
+
+                        <core:Title text="General:" />
+                        <Label text="Material:"></Label>
+                        <Input value="{material}"></Input>
+                        <Label text="Delivary Date:"></Label>
+                        <Input value="{delivery_date}"></Input>
+                        
+                    </f:content>
+                    
+                   
+                </f:SimpleForm>
+                <!-- <f:SimpleForm editable="true" layout="ResponsiveGridLayout">
+                    <f:content>
+                        <Title text="Reference Data"></Title>
+                        <Label text="Acquision Date:"></Label>
+
+                    </f:content>
+
+                </f:SimpleForm> -->
+            </content>
+            </IconTabFilter>
+            <IconTabFilter  text="Location" key="location">
+            <content>
+                <f:SimpleForm editable="true" layout="ResponsiveGridLayout">
+                    <f:content>
+                        <Title text="Location Data" />
+                        <Label text="Main Plant"></Label>
+                        <Input value="{Main_plant}"></Input>
+                        <Label text="Room"></Label>
+                        <Input value="{Room}"></Input>
+                        <Label text="Work Center"></Label>
+                        <Input value="{Work_center}"></Input>
+                        <Label text="Sort Field"></Label>
+                        <Input value="{Sort_field}"></Input>
+                        <core:Title text="Structuring" />
+                        <Label text="Functional Loc"></Label>
+                        <Input value="{Functional_loc}"></Input> 
+                    </f:content>
+                </f:SimpleForm>
+            </content>
+            <Toolbar >
+                <ToolbarSpacer ></ToolbarSpacer>
+                <Button text="Save" type="Emphasized" ></Button>
+            </Toolbar>
+            </IconTabFilter>
+            <IconTabFilter  text="Oraganization" key="oraganization">
+                <content>
+                    <f:SimpleForm editable="true" layout="ResponsiveGridLayout">
+                        <core:Title text="Account Assignment" />
+                        <Label text="Company Code"></Label>
+                        <Input value="{company_code}"></Input>
+                        <Label text="Bussiness Area"></Label>
+                        <Input value="{business_area}"></Input>
+                        <Label text="Asset"></Label>
+                        <Input value="{asset}"></Input>
+                        <!-- <Input value="{}"></Input> -->
+                        <Label text="Cost Center"></Label>
+                        <Input value="{cost_center}"></Input>
+                        <!-- <Input value="{}"></Input> -->
+                        <Label text="WBS Element"></Label>
+                        <Input value="{wbs_element}"></Input>
+                        <Label text="StandgOrder"></Label>
+                        <Input value="{standing_order}"></Input>
+                        <Label text="SetlementOrder"></Label>
+                        <Input value="{settlement}"></Input>
+                        <core:Title text="Responsibilities" />
+                        <Label text="Planning Point"></Label>
+                        <Input value="{planning_point}"></Input>
+                        <Label text="Planner Group"></Label>
+                        <Input value="{planner_group}"></Input>
+                        <Label text="Main WorkCtr"></Label>
+                        <Input value="{main_work_center}"></Input>
+                        <!-- <Input value="{}"></Input> -->
+                        <Label text="Catelog Profile"></Label>
+                        <Input value="{catalog_profile}"></Input>
+                        
+                    </f:SimpleForm>
+                </content>
+            </IconTabFilter>
+        </items>
+
+    </IconTabBar>         
+    </Page>
+</mvc:View>

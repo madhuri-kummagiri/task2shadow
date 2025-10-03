@@ -1,0 +1,64 @@
+<mvc:View xmlns:core="sap.ui.core" controllerName="task.task2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" 
+    xmlns:tnt="sap.tnt">
+    <Page id="page" title="{i18n>title}">
+    <tnt:ToolHeader id="shellLikeToolHeaderOnlyMandatoryControls" class="sapUiTinyMargin sapUiLargeMarginTop">
+			<Image src="https://i.pinimg.com/280x280_RS/15/05/43/150543951b1391fddcbd7a47c441976c.jpg" decorative="false" press="onLogoPressed" tooltip="SAP Logo" width="60px" height="30px">
+				<layoutData>
+					<OverflowToolbarLayoutData id="id1" priority="NeverOverflow"/>
+				</layoutData>
+			</Image>
+			<Title text="Equipment Data Display" id="id3" wrapping="false">
+				<layoutData>
+					<OverflowToolbarLayoutData id="id2" priority="Disappear"/>
+				</layoutData>
+			</Title>
+            <ToolbarSpacer ></ToolbarSpacer>
+            <HBox >
+                <items>
+                    <core:Icon src="sap-icon://action-settings"></core:Icon>  
+                </items>
+                 
+            </HBox>
+            
+            <HBox >
+                <items>
+                    <core:Icon src="sap-icon://document-text"></core:Icon>  
+                </items>
+                 
+            </HBox>
+            
+
+
+	</tnt:ToolHeader>
+        <content>
+            <Table id="tableid" items="{/equipment}" mode="SingleSelectLeft" selectionChange="onRowSelect">
+                <columns>
+                    <Column >
+                        <Text text="Equipment NO"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Equipment Description"></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Material"   ></Text>
+                    </Column>
+                    <Column >
+                        <Text text="Equipment Size "></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem type="Navigation">
+                        <cells>
+                            <Text text="{equipment_no}"></Text>
+                            <Text text="{description}"></Text>
+                            <Text text="{material}"></Text>
+                            <Text text="{equipment_size}"></Text>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,66 @@
+{
+  "general_data": [
+    {
+      "equipment_no": "EQ-1001",
+      "object_type": "Pump",
+      "authoriz_group": "ENG",
+      "weight": "Heavy",
+      "size_dimension": "Medium",
+      "inventory_no": "INV-1001",
+      "material": "Stainless Steel",
+      "delivery_date": "2023-05-10"
+    },
+    {
+      "equipment_no": "EQ-1002",
+      "object_type": "Compressor",
+      "authoriz_group": "MTN",
+      "weight": "Heavy",
+      "size_dimension": "Large",
+      "inventory_no": "INV-1002",
+      "material": "Cast Iron",
+      "delivery_date": "2022-11-18"
+    },
+    {
+      "equipment_no": "EQ-1003",
+      "object_type": "Control Panel",
+      "authoriz_group": "ENG",
+      "weight": "Light",
+      "size_dimension": "Small",
+      "inventory_no": "INV-1003",
+      "material": "Aluminum",
+      "delivery_date": "2023-08-01"
+    },
+    {
+      "equipment_no": "EQ-1004",
+      "object_type": "Conveyor System",
+      "authoriz_group": "ENG",
+      "weight": "Medium",
+      "inventory_no": "INV-1004", 
+      "delivery_date": "2023-03-15"
+    },
+    {
+      "equipment_no": "EQ-1005",
+      "object_type": "Heat Exchanger",
+      "authoriz_group": "MTN",
+      "weight": "Heavy",
+      "inventory_no": "INV-1005",
+      "delivery_date": "2022-09-30"
+    },
+    {
+      "equipment_no": "EQ-1006",
+      "object_type": "Robotic Arm",
+      "authoriz_group": "ENG",
+      "weight": "Light",
+      "inventory_no": "INV-1006",
+      "delivery_date": "2024-01-12"
+    },
+    {
+      "equipment_no": "EQ-1007",
+      "object_type": "Filtration System",
+      "authoriz_group": "RET",
+      "weight": "Light",
+      "inventory_no": "INV-1007",
+      "delivery_date": "2021-07-22"
+    }
+  ]
+}

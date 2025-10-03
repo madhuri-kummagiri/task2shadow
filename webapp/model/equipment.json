@@ -1,0 +1,329 @@
+{
+  "equipment": [
+    {
+      "equipment_no": "EQ-1001",
+      "description": "Centrifugal Pump Model X",
+      "material": "Stainless Steel",
+      "category": "Pumps",
+      "system_status": "Active",
+      "user_status": "In Use",
+      "equipment_size": "Medium",
+      
+      "object_type": "Pump",
+      "authoriz_group": "ENG",
+      "weight": "150",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1001",
+      "delivery_date": "2023-05-10",
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "SteelTech Industries",
+      "Manufacturer_Country": "Germany",
+      "Model_No": "STX-500",
+      "Construction_Year": "2022",
+      "Construction_Month": "06",
+      "Manufacture_Part_No": "ST500-PUMP",
+      "Manufacture_Serial_No": "STX500-001",
+
+      
+      "Main_plant": "Plant-A",
+      "Room": "Room-01",
+      "Work_center": "WC-1001",
+      "Sort_field": "PUM-001",
+      "Functional_loc": "LOC-GE-001",
+
+      
+      "company_code": "CC100",
+      "business_area": "BA01",
+      "asset": "AST-1001",
+      "cost_center": "CCTR-ENG",
+      "wbs_element": "WBS-1001",
+      "standing_order": "SO-1001",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1001",
+      "catalog_profile": "CAT-STD"
+
+
+
+    },
+    {
+      "equipment_no": "EQ-1002",
+      "description": "Industrial Air Compressor",
+      "material": "Cast Iron",
+      "category": "Compressors",
+      "system_status": "Maintenance",
+      "user_status": "Offline",
+      "equipment_size": "Large",
+      
+      "object_type": "Compressor",
+      "authoriz_group": "MTN",
+      "weight": "300",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1002",
+      "delivery_date": "2022-11-18",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "IronWorks Ltd.",
+      "Manufacturer_Country": "USA",
+      "Model_No": "IW-C300",
+       "Construction_Year": "2021",
+      "Construction_Month": "11",
+      "Manufacture_Part_No": "IW300-COMP",
+      "Manufacture_Serial_No": "IWC300-002",
+
+      
+      "Main_plant": "Plant-A",
+      "Room": "Room-02",
+      "Work_center": "WC-1002",
+      "Sort_field": "COM-002",
+      "Functional_loc": "LOC-US-002",
+
+      
+      "company_code": "CC100",
+      "business_area": "BA02",
+      "asset": "AST-1002",
+      "cost_center": "CCTR-MTN",
+      "wbs_element": "WBS-1002",
+      "standing_order": "SO-1002",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1002",
+      "catalog_profile": "CAT-STD"
+
+    },
+    {
+      "equipment_no": "EQ-1003",
+      "description": "PLC Control Panel",
+      "material": "Aluminum",
+      "category": "Electrical Systems",
+      "system_status": "Active",
+      "user_status": "In Use",
+      "equipment_size": "Small",
+      
+      "object_type": "Control Panel",
+      "authoriz_group": "ENG",
+      "weight": "50",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1003",
+      "delivery_date": "2023-08-01",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "AluControl Systems",
+      "Manufacturer_Country": "Japan",
+      "Model_No": "AC-100",
+       "Construction_Year": "2023",
+      "Construction_Month": "01",
+      "Manufacture_Part_No": "AC100-CTRL",
+      "Manufacture_Serial_No": "AC100-003",
+
+      
+      "Main_plant": "Plant-B",
+      "Room": "Room-03",
+      "Work_center": "WC-1003",
+      "Sort_field": "ELE-003",
+      "Functional_loc": "LOC-JA-003",
+
+      
+      "company_code": "CC200",
+      "business_area": "BA02",
+      "asset": "AST-1003",
+      "cost_center": "CCTR-ENG",
+      "wbs_element": "WBS-1003",
+      "standing_order": "SO-1003",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1003",
+      "catalog_profile": "CAT-STD"
+
+
+    },
+    {
+      "equipment_no": "EQ-1004",
+      "description": "Conveyor Belt System",
+      "material": "Rubber & Steel",
+      "category": "Material Handling",
+      "system_status": "Active",
+      "user_status": "Idle",
+      "equipment_size": "Large",
+      
+      
+      "object_type": "Conveyor System",
+      "authoriz_group": "ENG",
+      "weight": "200",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1004", 
+      "delivery_date": "2023-03-15",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "FlexiMove Corp.",
+      "Manufacturer_Country": "Canada",
+      "Model_No": "FM-RS200",
+       "Construction_Year": "2022",
+      "Construction_Month": "03",
+      "Manufacture_Part_No": "FM200-CONV",
+      "Manufacture_Serial_No": "FMRS200-004",
+
+      
+      "Main_plant": "Plant-B",
+      "Room": "Room-04",
+      "Work_center": "WC-1004",
+      "Sort_field": "MAT-004",
+      "Functional_loc": "LOC-CA-004",
+
+      
+      "company_code": "CC200",
+      "business_area": "BA02",
+      "asset": "AST-1004",
+      "cost_center": "CCTR-ENG",
+      "wbs_element": "WBS-1004",
+      "standing_order": "SO-1004",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1004",
+      "catalog_profile": "CAT-STD"
+
+
+
+    },
+    {
+      "equipment_no": "EQ-1005",
+      "description": "Heat Exchanger Unit",
+      "material": "Copper",
+      "category": "HVAC",
+      "system_status": "Faulty",
+      "user_status": "Under Repair",
+      "equipment_size": "Medium",
+      
+      "object_type": "Heat Exchanger",
+      "authoriz_group": "MTN",
+      "weight": "180",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1005",
+      "delivery_date": "2022-09-30",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "HeatFlow Systems",
+      "Manufacturer_Country": "UK",
+      "Model_No": "HF-CX150",
+       "Construction_Year": "2021",
+      "Construction_Month": "09",
+      "Manufacture_Part_No": "HF150-HEAT",
+      "Manufacture_Serial_No": "HFCX150-005",
+
+      
+      "Main_plant": "Plant-B",
+      "Room": "Room-05",
+      "Work_center": "WC-1005",
+      "Sort_field": "HVA-005",
+      "Functional_loc": "LOC-UK-005"
+
+
+    },
+    {
+      "equipment_no": "EQ-1006",
+      "description": "Robotic Arm Assembly",
+      "material": "Carbon Fiber",
+      "category": "Automation",
+      "system_status": "Active",
+      "user_status": "In Use",
+      "equipment_size": "Medium",
+      
+      
+      "object_type": "Robotic Arm",
+      "authoriz_group": "ENG",
+      "weight": "80",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1006",
+      "delivery_date": "2024-01-12",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "AutoMech Robotics",
+      "Manufacturer_Country": "South Korea",
+      "Model_No": "AM-RB80",
+       "Construction_Year": "2024",
+      "Construction_Month": "01",
+      "Manufacture_Part_No": "AM80-ARM",
+      "Manufacture_Serial_No": "AMRB80-006",
+
+      
+      "Main_plant": "Plant-B",
+      "Room": "Room-06",
+      "Work_center": "WC-1006",
+      "Sort_field": "AUT-006",
+      "Functional_loc": "LOC-SO-006",
+
+      
+      "company_code": "CC200",
+      "business_area": "BA02",
+      "asset": "AST-1006",
+      "cost_center": "CCTR-ENG",
+      "wbs_element": "WBS-1006",
+      "standing_order": "SO-1006",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1006",
+      "catalog_profile": "CAT-STD"
+
+    },
+    {
+      "equipment_no": "EQ-1007",
+      "description": "Water Filtration System",
+      "material": "Polypropylene",
+      "category": "Utilities",
+      "system_status": "Decommissioned",
+      "user_status": "Retired",
+      "equipment_size": "Large",
+      
+      "object_type": "Filtration System",
+      "authoriz_group": "RET",
+      "weight": "60",
+      "weight_gm":"KG",
+      "inventory_no": "INV-1007",
+      "delivery_date": "2021-07-22",
+
+      
+      "Acquisition_Date": "2023-04-01",
+      "Manufacturer": "PureFlow Systems",
+      "Manufacturer_Country": "India",
+      "Model_No": "PF-WF60",
+       "Construction_Year": "2020",
+      "Construction_Month": "07",
+      "Manufacture_Part_No": "PF60-FILT",
+      "Manufacture_Serial_No": "PFWF60-007",
+
+      
+      "Main_plant": "Plant-B",
+      "Room": "Room-07",
+      "Work_center": "WC-1007",
+      "Sort_field": "UTI-007",
+      "Functional_loc": "LOC-IN-007",
+
+      
+      "company_code": "CC200",
+      "business_area": "BA02",
+      "asset": "AST-1007",
+      "cost_center": "CCTR-RET",
+      "wbs_element": "WBS-1007",
+      "standing_order": "SO-1007",
+      "settlement": "SET-001",
+      "planning_point": "PP-01",
+      "planner_group": "PG-01",
+      "main_work_center": "MWC-1007",
+      "catalog_profile": "CAT-STD"
+
+
+
+    }
+  ]
+}
